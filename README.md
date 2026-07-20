@@ -3,6 +3,8 @@
 Backend engineer — TypeScript / Node.js / NestJS, ~10 years. By day I build and run
 production backends; this profile is the side-project shelf.
 
+Most of my production work lives in private repos.
+
 **Now:** [kiryl.zip](https://kiryl.zip) — my site and writing.
 
 **Shipped:**
